@@ -45,19 +45,31 @@
 
 
 
+# examiners_names =  ["yusuf", "umar", "yahiya", "abrahman","denizuh","nafe"]
+# examiners_marks = [76,56,76,29,98,45]
+
+# teacher = 0
+
+# while teacher <= 5:
+#     print(examiners_names[teacher], examiners_marks[teacher])
+#     teacher += 1
+
+#items_to_purchase = ["Flour", "Baking Soda", "Garam Masala", "Ketchup"]
+#
+#item_pointer = 0
+#
+#while item_pointer <= 3:
+#    print(items_to_purchase[item_pointer])
+#    item_pointer+=2
+#
 
 
 
 
+items_to_sell = ["package", "course", "slideshow", "website"]
 
+items_pointer = 0
 
-
-
-examiners_names =  ["yusuf", "umar", "yahiya", "abrahman","denizuh","nafe"]
-examiners_marks = [76,56,76,29,98,45]
-
-teacher = 0
-
-while teacher <= 5:
-    print(examiners_names[teacher], examiners_marks[teacher])
-    teacher += 1
+while items_pointer <= 3:
+    print(items_to_sell[items_pointer])
+    items_pointer+=1
